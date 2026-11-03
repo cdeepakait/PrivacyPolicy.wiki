@@ -2,6 +2,8 @@
 
 **Effective Date:** November 24, 2025
 
+> 🌐 **Official Web Version:** [https://deepak-android.web.app/altimeter/privacy.html](https://deepak-android.web.app/altimeter/privacy.html)
+
 ## 1. Introduction
 Welcome to The Altimeter. We value your privacy and are committed to protecting your personal data. This Privacy Policy explains how we collect, use, and share information when you use our mobile application.
 
